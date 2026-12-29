@@ -18,3 +18,11 @@ footer { border-top: 1px solid var(--rule); margin-top: 40px; padding-top: 16px;
 .home img { width: 128px; height: 128px; border-radius: 28px; margin-bottom: 16px; }
 .links a { display: inline-block; margin: 8px 12px; }
 .store { display: inline-block; margin: 8px 0 4px; padding: 10px 20px; border-radius: 10px; background: var(--ink); color: var(--bg); text-decoration: none; font-weight: 600; }
+.step { display: flex; gap: 24px; align-items: flex-start; border-top: 1px solid var(--rule); margin-top: 32px; padding-top: 32px; }
+.step img { width: 230px; height: auto; flex: none; border: 1px solid var(--rule); border-radius: 26px; }
+.step h2 { margin-top: 0; }
+.small { color: var(--muted); font-size: 15px; }
+@media (max-width: 560px) {
+  .step { display: block; }
+  .step img { display: block; margin: 0 auto 24px; max-width: 70%; }
+}
